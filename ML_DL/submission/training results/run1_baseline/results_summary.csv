@@ -1,0 +1,7 @@
+model,test_set,windows,accuracy,balanced_accuracy,macro_f1,train_seconds
+RandomForest,public_val,3572,0.938,0.913,0.909,16.5
+RandomForest,public_test,3071,0.852,0.819,0.819,16.5
+RandomForest,private,9285,0.664,0.655,0.661,16.5
+CNN,public_val,3572,0.943,0.915,0.916,41.6
+CNN,public_test,3071,0.861,0.835,0.827,41.6
+CNN,private,9285,0.521,0.523,0.505,41.6

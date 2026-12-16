@@ -1,0 +1,4 @@
+model,public_acc,public_bal_acc,public_macro_f1,private_acc,private_bal_acc,private_macro_f1,train_seconds
+RandomForest,0.851,0.818,0.818,0.664,0.655,0.661,22.939
+CNN,0.769,0.723,0.69,0.529,0.535,0.546,18.702
+GRU,0.879,0.851,0.85,0.591,0.599,0.583,22.721

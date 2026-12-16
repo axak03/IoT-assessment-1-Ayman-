@@ -1,0 +1,6 @@
+activity,identity_accuracy
+downstairs,0.929
+standing,0.843
+running,0.824
+upstairs,0.793
+walking,0.714

@@ -1,0 +1,4 @@
+model,public_acc_mean,public_bal_acc_mean,private_acc_mean,private_bal_acc_mean,private_macro_f1_mean,private_walking_recall_mean,public_acc_std,public_bal_acc_std,private_acc_std,private_bal_acc_std,private_macro_f1_std,private_walking_recall_std
+RandomForest,0.8546,0.8229,0.6579,0.6486,0.6548,0.6788,0.004,0.0049,0.0033,0.0036,0.0036,0.0038
+CNN,0.8668,0.8392,0.5065,0.5098,0.4974,0.1741,0.025,0.029,0.0718,0.0693,0.0648,0.2567
+GRU,0.8024,0.7635,0.5415,0.5418,0.547,0.2873,0.0209,0.0257,0.0297,0.0293,0.0285,0.0976

@@ -1,0 +1,6 @@
+activity,train,val,test,total
+walking,3237,754,543,4534
+running,4000,988,576,5564
+standing,4000,1000,1000,6000
+upstairs,2632,425,494,3551
+downstairs,2216,405,458,3079

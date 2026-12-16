@@ -1,0 +1,8 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+joblib
+# Only needed for the CNN and GRU (Python 3.10 to 3.12 recommended; Google Colab has it installed):
+tensorflow

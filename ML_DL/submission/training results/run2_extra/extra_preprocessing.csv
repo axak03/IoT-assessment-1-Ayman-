@@ -1,0 +1,5 @@
+preprocessing,public_test_acc,private_acc,private_balanced_acc,private_standing_recall
+baseline,0.851,0.664,0.655,0.593
+demean,0.853,0.655,0.646,0.59
+smooth,0.768,0.617,0.611,0.379
+demean+smooth,0.764,0.589,0.581,0.339

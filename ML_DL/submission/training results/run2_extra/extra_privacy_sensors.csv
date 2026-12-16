@@ -1,0 +1,4 @@
+sensors_used_by_attacker,identity_accuracy
+acc + gyro,0.827
+accelerometer only,0.74
+gyroscope only,0.696

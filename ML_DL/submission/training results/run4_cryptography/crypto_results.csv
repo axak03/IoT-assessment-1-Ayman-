@@ -1,0 +1,12 @@
+experiment,item,value
+C1,HMAC-SHA256 microseconds/window,4.6
+C1,AES-GCM encrypt microseconds/window,2.3
+C1,AES-GCM decrypt microseconds/window,17.9
+C1,AES-GCM overhead bytes/window,28.0
+C2,accuracy clean,0.756
+C2,"accuracy tampered, no integrity check",0.303
+C2,HMAC detection rate,1.0
+C2,AES-GCM detection rate,1.0
+C3,IDs recovered from plain SHA-256,5.0
+C3,"seconds to brute-force 1,000,000 IDs",1.2
+C3,IDs recovered from keyed HMAC,0.0

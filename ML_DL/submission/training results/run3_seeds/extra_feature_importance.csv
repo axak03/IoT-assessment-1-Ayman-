@@ -1,0 +1,16 @@
+feature,importance
+acc_y_std,0.0892
+acc_mag_mean,0.0827
+gyro_x_std,0.0705
+gyro_mag_mean,0.0603
+acc_z_std,0.0578
+acc_y_max,0.0578
+gyro_x_max,0.0554
+acc_z_min,0.0552
+acc_z_max,0.0417
+acc_mag_std,0.0416
+acc_y_min,0.0407
+acc_mag_max,0.0342
+acc_x_std,0.0312
+gyro_z_max,0.0304
+gyro_y_mean,0.0275

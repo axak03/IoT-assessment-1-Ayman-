@@ -1,0 +1,37 @@
+RandomForest seed 1: public acc 0.855 | private acc 0.659 | private walking recall 0.68 | 23 s
+CNN          seed 1: public acc 0.901 | private acc 0.554 | private walking recall 0.63 | 28 s
+GRU          seed 1: public acc 0.778 | private acc 0.583 | private walking recall 0.41 | 23 s
+RandomForest seed 2: public acc 0.851 | private acc 0.662 | private walking recall 0.68 | 24 s
+CNN          seed 2: public acc 0.860 | private acc 0.382 | private walking recall 0.09 | 18 s
+GRU          seed 2: public acc 0.818 | private acc 0.526 | private walking recall 0.36 | 24 s
+RandomForest seed 3: public acc 0.853 | private acc 0.659 | private walking recall 0.68 | 25 s
+CNN          seed 3: public acc 0.834 | private acc 0.532 | private walking recall 0.02 | 13 s
+GRU          seed 3: public acc 0.829 | private acc 0.533 | private walking recall 0.28 | 21 s
+RandomForest seed 4: public acc 0.852 | private acc 0.655 | private walking recall 0.67 | 24 s
+CNN          seed 4: public acc 0.879 | private acc 0.510 | private walking recall 0.09 | 16 s
+GRU          seed 4: public acc 0.790 | private acc 0.559 | private walking recall 0.20 | 18 s
+RandomForest seed 5: public acc 0.861 | private acc 0.654 | private walking recall 0.68 | 22 s
+CNN          seed 5: public acc 0.861 | private acc 0.554 | private walking recall 0.03 | 15 s
+GRU          seed 5: public acc 0.796 | private acc 0.507 | private walking recall 0.19 | 32 s
+
+===== MEAN +/- STD OVER 5 SEEDS =====
+                   public_acc   public_bal_acc      private_acc  private_bal_acc private_macro_f1 private_walking_recall
+model                                                                                                                   
+RandomForest  0.855 +/- 0.004  0.823 +/- 0.005  0.658 +/- 0.003  0.649 +/- 0.004  0.655 +/- 0.004        0.679 +/- 0.004
+CNN           0.867 +/- 0.025  0.839 +/- 0.029  0.506 +/- 0.072  0.510 +/- 0.069  0.497 +/- 0.065        0.174 +/- 0.257
+GRU           0.802 +/- 0.021  0.764 +/- 0.026  0.541 +/- 0.030  0.542 +/- 0.029  0.547 +/- 0.029        0.287 +/- 0.098
+
+Top 10 Random Forest features:
+       feature  importance
+    acc_y_std      0.0892
+ acc_mag_mean      0.0827
+   gyro_x_std      0.0705
+gyro_mag_mean      0.0603
+    acc_z_std      0.0578
+    acc_y_max      0.0578
+   gyro_x_max      0.0554
+    acc_z_min      0.0552
+    acc_z_max      0.0417
+  acc_mag_std      0.0416
+
+Saved: results_seeds.txt, extra_seeds_*.csv, extra_feature_importance.csv, fig9-fig11, cm_seed1_*.png, models/

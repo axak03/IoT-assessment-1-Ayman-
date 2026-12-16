@@ -1,0 +1,8 @@
+defence,identity_accuracy,activity_accuracy
+none,0.827,0.846
+noise x0.5,0.712,0.819
+noise x1.0,0.622,0.732
+noise x2.0,0.428,0.575
+downsample /2,0.816,0.833
+downsample /5,0.764,0.814
+smoothing,0.82,0.855

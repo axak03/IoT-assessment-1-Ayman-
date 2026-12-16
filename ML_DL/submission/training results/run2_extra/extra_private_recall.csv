@@ -1,0 +1,4 @@
+model,walking,running,standing,upstairs,downstairs
+RandomForest,0.673,0.982,0.593,0.45,0.576
+CNN,0.13,0.699,0.782,0.523,0.541
+GRU,0.101,0.829,0.785,0.539,0.742

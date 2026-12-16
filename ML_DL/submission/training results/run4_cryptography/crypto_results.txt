@@ -1,0 +1,35 @@
+Model used for the tamper test: nearest-centroid classifier on the same 32 window features.
+Test set: 1000 sensor windows of 2400 bytes each (100 samples x 6 channels, float32)
+
+
+C1. Cost of protecting each sensor window
+-----------------------------------------
+HMAC-SHA256 tag: 4.6 microseconds per window, +32 bytes
+AES-256-GCM encrypt: 2.3 us/window, decrypt: 17.9 us/window (round trip correct: True)
+Size overhead: 28 bytes per window (1.2%): 12-byte nonce + 16-byte tag
+A window arrives every 1 second per sensor, so this cost is tiny even for small IoT devices.
+
+
+C2. An attacker changes the sensor data in transit
+--------------------------------------------------
+Model accuracy on clean data:              75.6%
+Model accuracy after tampering, no checks: 30.3%  (running called 'standing': 100%)
+With HMAC-SHA256: tampered windows accepted 0 of 1000  -> detection rate 100%
+With AES-256-GCM: altered packets rejected 1000 of 1000 -> detection rate 100%
+Limits: this protects data on the way. It does not help if the sending app or sensor is compromised
+(a trojan app), if the key is stolen, or against the receiver, who sees the decrypted data.
+
+
+C3. Hashing an ID with a small ID space does not anonymise it
+-------------------------------------------------------------
+Plain SHA-256 of 6-digit IDs: recovered 5 of 5 IDs by brute force in 1.2 s
+Keyed HMAC with a secret key: attacker without the key recovered 0 IDs (tried 100,000 guesses)
+Lesson: pseudonyms (M1..M5 or keyed tokens) are better than plain hashes, and neither stops
+re-identification from behaviour, which is what our gait/identity experiment showed.
+
+
+KEY MESSAGE
+Encryption and integrity checks are cheap and stop outsiders reading or changing IoT data in transit.
+They do not stop a legitimate or compromised app from analysing the data, so our identity leak remains.
+Defence needs both: cryptography AND data minimisation, on-device processing and permission controls.
+
